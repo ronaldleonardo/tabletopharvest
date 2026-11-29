@@ -389,7 +389,7 @@
   {
    "id": "mars-hydro-fc-4800",
    "name": "Mars Hydro FC-4800",
-   "price": 271.99,
+   "price": 339.99,
    "watts": 480,
    "coverage": "4x4 ft",
    "chips": "Samsung LM301B",
@@ -400,7 +400,7 @@
    "best": "upgrade",
    "search": "Mars+Hydro+FC-4800+LED+grow+light",
    "asin": "B08BLGRZX7",
-   "updated": "2026-11-23"
+   "updated": "2026-11-29"
   },
   {
    "id": "hlg-300l-rspec",
@@ -532,5 +532,5 @@
   }
  ],
  "tag": "tabletopharve-20",
- "updated": "2026-11-26"
+ "updated": "2026-11-29"
 }
