@@ -787,8 +787,8 @@
       "dimmable LED panel",
       "outlet timer"
     ],
-    "status": "pending",
-    "notes": "Commercial intent, links into /grow-lights database. Distinct from how-much-light-does-lettuce-need (DLI, not product)."
+    "status": "done",
+    "notes": "Published 2026-12-01. Buying guide: best grow light for lettuce indoors. Core: buy micromoles per second per dollar and spread, not box watts. Middle twist: Meng and Runkle (MSU, Produce Grower 2021) found warm-white lettuce 26-40% higher light use efficiency than red+blue at identical 180 PPFD, so the lettuce-tuned pink panel loses. 7 affiliate links, 5 internal posts, 3 GLDB."
   },
   {
     "keyword": "does flushing hydroponics before harvest make lettuce taste better",
@@ -837,5 +837,30 @@
     ],
     "status": "pending",
     "notes": "Oxygen-delivery buyer intent. Links back to root rot + water temperature."
+  },
+  {
+    "keyword": "how to stop lettuce bolting indoors",
+    "slug": "stop-lettuce-bolting-indoors",
+    "intent": "informational",
+    "products": [
+      "bolting-resistant lettuce seeds",
+      "clip fan",
+      "thermometer hygrometer"
+    ],
+    "status": "pending",
+    "notes": "Follow-up to why-is-my-lettuce-bolting-indoors, must not duplicate: focus on the 3 tricks (cut the heat, 12h light, pick bolt-resistant varieties) with a day-by-day bolt clock."
+  },
+  {
+    "keyword": "best hydroponic nutrients for lettuce",
+    "slug": "best-nutrients-for-lettuce-hydroponics",
+    "intent": "commercial",
+    "products": [
+      "leafy greens nutrient kit",
+      "cal-mag",
+      "pH up and down kit",
+      "EC meter"
+    ],
+    "status": "pending",
+    "notes": "Commercial gap: site covers EC/ppm and water changes but has no nutrient pick article. Compare 3-part vs 1-part, cost per gallon, and the lettuce EC band 0.8-1.6."
   }
 ]
