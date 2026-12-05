@@ -404,7 +404,9 @@
    "best": "upgrade",
    "search": "Mars+Hydro+FC-4800+LED+grow+light",
    "asin": "B08BLGRZX7",
-   "updated": "2026-11-29"
+   "updated": "2026-12-05",
+   "priceDate": "2026-12-05",
+   "priceUpdated": "2026-12-05"
   },
   {
    "id": "hlg-300l-rspec",
@@ -418,7 +420,10 @@
    "rating": 4.8,
    "reviews": 900,
    "best": "quality",
-   "search": "HLG+300L+RSpec+LED+grow+light"
+   "search": "HLG+300L+RSpec+LED+grow+light",
+   "updated": "2026-12-05",
+   "priceDate": "2026-12-05",
+   "priceNote": "No Amazon US listing as of 2026-12-05; price held from vendor reference (checked Amazon storefront + search)"
   },
   {
    "id": "migro-aray-4",
@@ -432,7 +437,10 @@
    "rating": 4.6,
    "reviews": 700,
    "best": "value-alt",
-   "search": "Migro+Aray+4+LED+grow+light"
+   "search": "Migro+Aray+4+LED+grow+light",
+   "updated": "2026-12-05",
+   "priceDate": "2026-12-05",
+   "priceNote": "No Amazon US listing as of 2026-12-05; price held from vendor reference (checked Amazon storefront + search)"
   },
   {
    "id": "gavita-1700e",
@@ -446,7 +454,10 @@
    "rating": 4.7,
    "reviews": 1100,
    "best": "commercial",
-   "search": "Gavita+1700E+LED+grow+light"
+   "search": "Gavita+1700E+LED+grow+light",
+   "updated": "2026-12-05",
+   "priceDate": "2026-12-05",
+   "priceNote": "No Amazon US listing as of 2026-12-05; price held from vendor reference (checked Amazon storefront + search)"
   },
   {
    "id": "bloom-plus-xp-2500",
@@ -460,7 +471,10 @@
    "rating": 4.4,
    "reviews": 1400,
    "best": "economy",
-   "search": "BloomPlus+XP-2500+LED+grow+light"
+   "search": "BloomPlus+XP-2500+LED+grow+light",
+   "updated": "2026-12-05",
+   "priceDate": "2026-12-05",
+   "priceNote": "No Amazon US listing as of 2026-12-05; price held from vendor reference (checked Amazon storefront + search)"
   },
   {
    "id": "medicgrow-fold-8",
@@ -536,5 +550,5 @@
   }
  ],
  "tag": "tabletopharve-20",
- "updated": "2026-12-03"
+ "updated": "2026-12-05"
 }
