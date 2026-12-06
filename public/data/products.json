@@ -14,12 +14,15 @@
    "best": "overall",
    "search": "Spider+Farmer+SF-1000+LED+grow+light",
    "asin": "B07TS82HWB",
-   "updated": "2026-11-24"
+   "updated": "2026-12-06",
+   "priceDate": "2026-12-06",
+   "priceUpdated": "2026-12-06",
+   "note": "Live Amazon price $69.99 (2026-12-06); unchanged"
   },
   {
    "id": "mars-hydro-ts-1000",
    "name": "Mars Hydro TS-1000",
-   "price": 85.49,
+   "price": 79.99,
    "watts": 150,
    "coverage": "2x2 flower / 3x3 veg",
    "chips": "Samsung LM301B",
@@ -30,8 +33,10 @@
    "best": "value",
    "search": "Mars+Hydro+TS-1000+LED+grow+light",
    "asin": "B07RSRX1RS",
-   "updated": "2026-11-30",
-   "note": "Live Amazon price $85.49 (Nov 30); earlier $76.49 was a short-term deal"
+   "updated": "2026-12-06",
+   "note": "Live Amazon price $79.99 (2026-12-06), 11% off typical $89.99; replaced $85.49",
+   "priceDate": "2026-12-06",
+   "priceUpdated": "2026-12-06"
   },
   {
    "id": "viparspectra-xs1500",
@@ -488,7 +493,10 @@
    "rating": 4.7,
    "reviews": 500,
    "best": "large",
-   "search": "Medic+Grow+Fold-8+LED+grow+light"
+   "search": "Medic+Grow+Fold-8+LED+grow+light",
+   "updated": "2026-12-06",
+   "priceDate": "2026-12-06",
+   "priceNote": "No Amazon US listing as of 2026-12-06; price held from vendor reference (checked Amazon search)"
   },
   {
    "id": "kind-led-x750",
@@ -502,7 +510,10 @@
    "rating": 4.5,
    "reviews": 600,
    "best": "commercial",
-   "search": "Kind+LED+X750+LED+grow+light"
+   "search": "Kind+LED+X750+LED+grow+light",
+   "updated": "2026-12-06",
+   "priceDate": "2026-12-06",
+   "priceNote": "No Amazon US listing as of 2026-12-06; price held from vendor reference (checked Amazon search)"
   },
   {
    "id": "hlg-650-r-spec",
@@ -516,7 +527,10 @@
    "rating": 4.8,
    "reviews": 400,
    "best": "quality",
-   "search": "HLG+650R+RSpec+LED+grow+light"
+   "search": "HLG+650R+RSpec+LED+grow+light",
+   "updated": "2026-12-06",
+   "priceDate": "2026-12-06",
+   "priceNote": "No Amazon US listing as of 2026-12-06; price held from vendor reference (checked Amazon search)"
   }
  ],
  "categories": [
@@ -550,5 +564,5 @@
   }
  ],
  "tag": "tabletopharve-20",
- "updated": "2026-12-05"
+ "updated": "2026-12-06"
 }
