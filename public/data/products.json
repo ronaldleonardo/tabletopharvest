@@ -52,14 +52,15 @@
    "best": "runner-up",
    "search": "Viparspectra+XS1500+Pro+LED+grow+light",
    "asin": "B0BNVFMJ5J",
-   "updated": "2026-11-25",
+   "updated": "2026-12-07",
    "priceUpdated": "2026-11-25",
-   "priceDate": "2026-11-25"
+   "priceDate": "2026-12-07",
+   "note": "Live Amazon price $99.99 (2026-12-07); unchanged"
   },
   {
    "id": "barrina-t5-4pack",
    "name": "Barrina T5 4-Pack",
-   "price": 26.34,
+   "price": 27.83,
    "watts": 40,
    "coverage": "2x4 ft shelf",
    "chips": "LED Strip",
@@ -70,14 +71,15 @@
    "best": "budget",
    "search": "Barrina+T5+4-Pack+LED+grow+light",
    "asin": "B0BKPF8D8G",
-   "updated": "2026-11-25",
-   "priceUpdated": "2026-11-25",
-   "priceDate": "2026-11-25"
+   "updated": "2026-12-07",
+   "priceUpdated": "2026-12-07",
+   "priceDate": "2026-12-07",
+   "note": "Live Amazon price $27.83 (2026-12-07), 13% off list $31.99; replaced $26.34 deal price"
   },
   {
    "id": "aerogarden-harvest",
    "name": "AeroGarden Harvest",
-   "price": 59.99,
+   "price": 79.99,
    "watts": 20,
    "coverage": "Countertop",
    "chips": "LED",
@@ -88,9 +90,10 @@
    "best": "starter",
    "search": "AeroGarden+Harvest+LED+grow+light",
    "asin": "B07CKK8Z78",
-   "updated": "2026-11-25",
-   "priceUpdated": "2026-11-25",
-   "priceDate": "2026-11-25"
+   "updated": "2026-12-07",
+   "priceUpdated": "2026-12-07",
+   "priceDate": "2026-12-07",
+   "note": "Live Amazon price $79.99 (2026-12-07); replaced $59.99 holiday deal"
   },
   {
    "id": "hlg-100-rspec",
@@ -107,13 +110,14 @@
    "search": "HLG+100+RSpec+LED+grow+light",
    "asin": "B07C59J8L2",
    "available": false,
-   "updated": "2026-11-25",
-   "priceNote": "Currently unavailable on Amazon US as of 2026-12-01"
+   "updated": "2026-12-07",
+   "priceNote": "Currently unavailable on Amazon US as of 2026-12-07 (listing still shows no buy box)",
+   "priceDate": "2026-12-07"
   },
   {
    "id": "spider-farmer-sf-2000",
    "name": "Spider Farmer SF-2000",
-   "price": 144.0,
+   "price": 145.99,
    "watts": 200,
    "coverage": "3x3 ft",
    "chips": "Samsung LM301B",
@@ -124,9 +128,10 @@
    "best": "upgrade",
    "search": "Spider+Farmer+SF-2000+LED+grow+light",
    "asin": "B07TVD1Y3K",
-   "priceUpdated": "2026-12-01",
-   "priceDate": "2026-12-01",
-   "updated": "2026-12-01"
+   "priceUpdated": "2026-12-07",
+   "priceDate": "2026-12-07",
+   "updated": "2026-12-07",
+   "note": "Live Amazon price $145.99 (2026-12-07), 34% off list $219.99; replaced $144.00"
   },
   {
    "id": "mars-hydro-fc-3000",
@@ -564,5 +569,5 @@
   }
  ],
  "tag": "tabletopharve-20",
- "updated": "2026-12-06"
+ "updated": "2026-12-07"
 }
