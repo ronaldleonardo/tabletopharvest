@@ -148,8 +148,9 @@
    "search": "Mars+Hydro+FC-3000+LED+grow+light",
    "asin": "B08BLGQKMY",
    "priceUpdated": "2026-12-02",
-   "priceDate": "2026-12-02",
-   "updated": "2026-12-02"
+   "priceDate": "2026-12-08",
+   "updated": "2026-12-08",
+   "note": "Live Amazon price $199.99 (2026-12-08); unchanged"
   },
   {
    "id": "ac-infinity-ionbeam",
@@ -166,8 +167,9 @@
    "search": "AC+Infinity+IONBEAM+S16+LED+grow+light",
    "asin": "B0C67BVDVH",
    "priceUpdated": "2026-12-02",
-   "priceDate": "2026-12-02",
-   "updated": "2026-12-02"
+   "priceDate": "2026-12-08",
+   "updated": "2026-12-08",
+   "note": "Live Amazon price $89.99 (2026-12-08); unchanged"
   },
   {
    "id": "viparspectra-p600",
@@ -185,9 +187,9 @@
    "asin": "B089NXK3Q2",
    "priceUpdated": "2026-12-02",
    "priceDate": "2026-12-02",
-   "updated": "2026-12-02",
+   "updated": "2026-12-08",
    "available": false,
-   "priceNote": "Currently unavailable on Amazon US as of 2026-12-02 (B089NXK3Q2 PDP shows 'Currently unavailable'; P600 absent from Amazon search for 'viparspectra p600', P700 is the current successor)"
+   "priceNote": "Amazon US listing B089NXK3Q2 still 'Currently unavailable' on 2026-12-08; price held at $70"
   },
   {
    "id": "growers-choice-roi-e720",
@@ -204,8 +206,9 @@
    "search": "Growers+Choice+ROI-E720+LED+grow+light",
    "asin": "B0CBL3ZC2K",
    "priceUpdated": "2026-12-02",
-   "priceDate": "2026-12-02",
-   "updated": "2026-12-02"
+   "priceDate": "2026-12-08",
+   "updated": "2026-12-08",
+   "note": "Live Amazon price $720.00 (2026-12-08), only 11 left in stock; unchanged"
   },
   {
    "id": "phlizon-cree-cob",
@@ -220,10 +223,10 @@
    "reviews": 3600,
    "best": "cheap",
    "search": "Phlizon+CREE+COB+2000W+LED+grow+light",
-   "updated": "2026-12-02",
+   "updated": "2026-12-08",
    "priceUpdated": "2026-12-02",
    "priceDate": "2026-12-02",
-   "priceNote": "No buyable Amazon US listing as of 2026-12-02. Phlizon COB Series 2000W found as B07MZ1QHKC but PDP reads 'Currently unavailable'; no ASIN stored (needs approval)",
+   "priceNote": "No buyable Amazon US listing as of 2026-12-08. Phlizon COB Series 2000W (B07MZ1QHKC) PDP still 'Currently unavailable'; price held at $90",
    "available": false
   },
   {
