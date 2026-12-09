@@ -244,9 +244,9 @@
    "search": "Unit+Farm+UF-2000+LED+grow+light",
    "asin": "B08JCQ6SGD",
    "available": false,
-   "priceNote": "Currently unavailable on Amazon US as of 2026-12-03",
-   "updated": "2026-12-03",
-   "priceUpdated": "2026-12-03",
+   "priceNote": "Amazon US listing B08JCQ6SGD still 'Currently unavailable' on 2026-12-09; price held at $110",
+   "updated": "2026-12-09",
+   "priceUpdated": "2026-12-09",
    "priceDate": "2026-12-03"
   },
   {
@@ -263,9 +263,9 @@
    "best": "power",
    "search": "Maxsisun+PB-2000+LED+grow+light",
    "available": false,
-   "priceNote": "No buyable Amazon US listing found as of 2026-12-03 (ASIN unknown)",
-   "updated": "2026-12-03",
-   "priceUpdated": "2026-12-03",
+   "priceNote": "No buyable Amazon US listing found as of 2026-12-09 (ASIN unknown; only a MAXSISUN live-video page surfaces); price held at $140",
+   "updated": "2026-12-09",
+   "priceUpdated": "2026-12-09",
    "priceDate": "2026-12-03"
   },
   {
@@ -283,15 +283,15 @@
    "search": "Vivosun+VS1000+LED+grow+light",
    "asin": "B09F2MG2L8",
    "available": false,
-   "priceNote": "Amazon US listing (VS1000E) currently unavailable as of 2026-12-03",
-   "updated": "2026-12-03",
-   "priceUpdated": "2026-12-03",
+   "priceNote": "Amazon US listing (VS1000E, B09F2MG2L8) still 'Currently unavailable' on 2026-12-09; price held at $76",
+   "updated": "2026-12-09",
+   "priceUpdated": "2026-12-09",
    "priceDate": "2026-12-03"
   },
   {
    "id": "mars-hydro-ts-600",
    "name": "Mars Hydro TS-600",
-   "price": 69.99,
+   "price": 56.99,
    "watts": 100,
    "coverage": "2x2 ft",
    "chips": "LED",
@@ -302,9 +302,9 @@
    "best": "budget",
    "search": "Mars+Hydro+TS-600+LED+grow+light",
    "asin": "B07VL8FZS1",
-   "updated": "2026-12-03",
-   "priceUpdated": "2026-12-03",
-   "priceDate": "2026-12-03"
+   "updated": "2026-12-09",
+   "priceUpdated": "2026-12-09",
+   "priceDate": "2026-12-09"
   },
   {
    "id": "viparspectra-xs1000",
@@ -320,9 +320,9 @@
    "best": "entry",
    "search": "VIPARSPECTRA+XS1000+LED+grow+light",
    "asin": "B08CK426V5",
-   "updated": "2026-12-03",
-   "priceUpdated": "2026-12-03",
-   "priceDate": "2026-12-03"
+   "updated": "2026-12-09",
+   "priceUpdated": "2026-12-09",
+   "priceDate": "2026-12-09"
   },
   {
    "id": "viparspectra-p2000",
@@ -572,5 +572,5 @@
   }
  ],
  "tag": "tabletopharve-20",
- "updated": "2026-12-07"
+ "updated": "2026-12-09"
 }
