@@ -353,7 +353,10 @@
    "rating": 4.7,
    "reviews": 2100,
    "best": "large",
-   "search": "Spider+Farmer+SF-3000+LED+grow+light"
+   "search": "Spider+Farmer+SF-3000+LED+grow+light",
+   "available": false,
+   "priceNote": "No Amazon US listing found as of 2026-12-10. Amazon search returns only SF300 (B08NWY5B4K), SE3000 (B08S6VVMZD) and G3000 (B0B1TW49FV); the Spider Farmer brand store has no SF-3000 either. Price held at $280",
+   "updated": "2026-12-10"
   },
   {
    "id": "spider-farmer-sf-7000",
@@ -367,12 +370,15 @@
    "rating": 4.7,
    "reviews": 1500,
    "best": "commercial",
-   "search": "Spider+Farmer+SF7000+LED+grow+light"
+   "search": "Spider+Farmer+SF7000+LED+grow+light",
+   "available": false,
+   "priceNote": "Amazon US listing B08NV52CN7 still resolves to the SF-1000 PDP (lp_asin mismatch, renders $69.99) and the Spider Farmer brand store shows SF7000 as 'Currently unavailable' on 2026-12-10. Price held at $489.99",
+   "updated": "2026-12-10"
   },
   {
    "id": "ac-infinity-ionframe-evo3",
    "name": "AC Infinity IONFRAME EVO3",
-   "price": 299,
+   "price": 299.0,
    "watts": 280,
    "coverage": "3x3 ft",
    "chips": "Samsung LM301H EVO",
@@ -383,13 +389,15 @@
    "best": "value",
    "search": "AC+Infinity+IONFRAME+EVO3+LED+grow+light",
    "asin": "B0C4M37X6F",
-   "updated": "2026-12-04",
-   "priceDate": "2026-12-04"
+   "updated": "2026-12-10",
+   "priceDate": "2026-12-10",
+   "note": "Live Amazon price $299.00 (2026-12-10); unchanged",
+   "priceUpdated": "2026-12-10"
   },
   {
    "id": "ac-infinity-ionframe-evo8",
    "name": "AC Infinity IONFRAME EVO8",
-   "price": 799,
+   "price": 799.0,
    "watts": 730,
    "coverage": "4x4 ft / 5x5 ft",
    "chips": "Samsung LM301H EVO",
@@ -400,8 +408,10 @@
    "best": "large",
    "search": "AC+Infinity+IONFRAME+EVO8+LED+grow+light",
    "asin": "B0C4M4PBGG",
-   "updated": "2026-12-04",
-   "priceDate": "2026-12-04"
+   "updated": "2026-12-10",
+   "priceDate": "2026-12-10",
+   "note": "Live Amazon price $799.00 (2026-12-10); unchanged",
+   "priceUpdated": "2026-12-10"
   },
   {
    "id": "mars-hydro-fc-4800",
@@ -417,9 +427,10 @@
    "best": "upgrade",
    "search": "Mars+Hydro+FC-4800+LED+grow+light",
    "asin": "B08BLGRZX7",
-   "updated": "2026-12-05",
-   "priceDate": "2026-12-05",
-   "priceUpdated": "2026-12-05"
+   "updated": "2026-12-10",
+   "priceDate": "2026-12-10",
+   "priceUpdated": "2026-12-10",
+   "note": "Live Amazon price $339.99 (2026-12-10); unchanged"
   },
   {
    "id": "hlg-300l-rspec",
@@ -572,5 +583,5 @@
   }
  ],
  "tag": "tabletopharve-20",
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }
