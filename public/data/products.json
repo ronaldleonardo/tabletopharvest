@@ -445,9 +445,10 @@
    "reviews": 900,
    "best": "quality",
    "search": "HLG+300L+RSpec+LED+grow+light",
-   "updated": "2026-12-05",
+   "updated": "2026-12-11",
    "priceDate": "2026-12-05",
-   "priceNote": "No Amazon US listing as of 2026-12-05; price held from vendor reference (checked Amazon storefront + search)"
+   "priceNote": "No buyable Amazon US listing on 2026-12-11. Previous ASIN B085SVBMZ5 now returns 404 (Page Not Found); HLG cards on Amazon show the 300L RSpec as 'Buying Options' only (marketplace offers, no buy box). Price held at $350",
+   "available": false
   },
   {
    "id": "migro-aray-4",
@@ -462,9 +463,10 @@
    "reviews": 700,
    "best": "value-alt",
    "search": "Migro+Aray+4+LED+grow+light",
-   "updated": "2026-12-05",
+   "updated": "2026-12-11",
    "priceDate": "2026-12-05",
-   "priceNote": "No Amazon US listing as of 2026-12-05; price held from vendor reference (checked Amazon storefront + search)"
+   "priceNote": "Amazon US listing B09WGTF3BL (MIGRO ARAY 4, 4-bar 250W, 4ft x 2ft) shows 'Currently unavailable' / no featured offers on 2026-12-11. MIGRO brand store lists ARAY 2, 3, 8, 12 and the newer 4x4/5x5 foldables, no buyable ARAY 4. Price held at $269",
+   "available": false
   },
   {
    "id": "gavita-1700e",
@@ -479,9 +481,10 @@
    "reviews": 1100,
    "best": "commercial",
    "search": "Gavita+1700E+LED+grow+light",
-   "updated": "2026-12-05",
+   "updated": "2026-12-11",
    "priceDate": "2026-12-05",
-   "priceNote": "No Amazon US listing as of 2026-12-05; price held from vendor reference (checked Amazon storefront + search)"
+   "priceNote": "No Gavita 1700E fixture listing on Amazon US as of 2026-12-11; only E-Series LED adapter/controller accessories (B098SMGG5D, B09LXCZ1RZ) surface. Price held at $699",
+   "available": false
   },
   {
    "id": "bloom-plus-xp-2500",
@@ -496,14 +499,15 @@
    "reviews": 1400,
    "best": "economy",
    "search": "BloomPlus+XP-2500+LED+grow+light",
-   "updated": "2026-12-05",
+   "updated": "2026-12-11",
    "priceDate": "2026-12-05",
-   "priceNote": "No Amazon US listing as of 2026-12-05; price held from vendor reference (checked Amazon storefront + search)"
+   "priceNote": "No BloomPlus XP2500 listing on Amazon US as of 2026-12-11. The BLOOM PLUS brand store (XP SERIES and all-products pages) lists only the XP1500 (B093F8K87K) and a BP-series 336-LED model. Price held at $160",
+   "available": false
   },
   {
    "id": "medicgrow-fold-8",
    "name": "Medic Grow Fold-8",
-   "price": 349.99,
+   "price": 269.99,
    "watts": 800,
    "coverage": "5x5 ft",
    "chips": "Samsung LM301H",
@@ -513,9 +517,11 @@
    "reviews": 500,
    "best": "large",
    "search": "Medic+Grow+Fold-8+LED+grow+light",
-   "updated": "2026-12-06",
-   "priceDate": "2026-12-06",
-   "priceNote": "No Amazon US listing as of 2026-12-06; price held from vendor reference (checked Amazon search)"
+   "updated": "2026-12-11",
+   "priceDate": "2026-12-11",
+   "asin": "B0HHJ3R3BC",
+   "note": "Live Amazon price $269.99 (2026-12-11) on new US listing B0HHJ3R3BC (Medic Grow FOLD-800, 800W, model no. Fold-800, in stock); replaced $349.99 vendor-reference price",
+   "priceUpdated": "2026-12-11"
   },
   {
    "id": "kind-led-x750",
@@ -583,5 +589,5 @@
   }
  ],
  "tag": "tabletopharve-20",
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }
