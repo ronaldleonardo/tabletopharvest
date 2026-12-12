@@ -14,10 +14,10 @@
    "best": "overall",
    "search": "Spider+Farmer+SF-1000+LED+grow+light",
    "asin": "B07TS82HWB",
-   "updated": "2026-12-06",
-   "priceDate": "2026-12-06",
-   "priceUpdated": "2026-12-06",
-   "note": "Live Amazon price $69.99 (2026-12-06); unchanged"
+   "updated": "2026-12-12",
+   "priceDate": "2026-12-12",
+   "priceUpdated": "2026-12-12",
+   "note": "Live Amazon price $69.99 (2026-12-12); unchanged"
   },
   {
    "id": "mars-hydro-ts-1000",
@@ -33,10 +33,10 @@
    "best": "value",
    "search": "Mars+Hydro+TS-1000+LED+grow+light",
    "asin": "B07RSRX1RS",
-   "updated": "2026-12-06",
-   "note": "Live Amazon price $79.99 (2026-12-06), 11% off typical $89.99; replaced $85.49",
-   "priceDate": "2026-12-06",
-   "priceUpdated": "2026-12-06"
+   "updated": "2026-12-12",
+   "note": "Live Amazon price $79.99 (2026-12-12), 6% off typical $85.49; unchanged",
+   "priceDate": "2026-12-12",
+   "priceUpdated": "2026-12-12"
   },
   {
    "id": "viparspectra-xs1500",
@@ -52,10 +52,10 @@
    "best": "runner-up",
    "search": "Viparspectra+XS1500+Pro+LED+grow+light",
    "asin": "B0BNVFMJ5J",
-   "updated": "2026-12-07",
-   "priceUpdated": "2026-11-25",
-   "priceDate": "2026-12-07",
-   "note": "Live Amazon price $99.99 (2026-12-07); unchanged"
+   "updated": "2026-12-12",
+   "priceUpdated": "2026-12-12",
+   "priceDate": "2026-12-12",
+   "note": "Live Amazon price $99.99 (2026-12-12); unchanged"
   },
   {
    "id": "barrina-t5-4pack",
@@ -536,9 +536,9 @@
    "reviews": 600,
    "best": "commercial",
    "search": "Kind+LED+X750+LED+grow+light",
-   "updated": "2026-12-06",
+   "updated": "2026-12-12",
    "priceDate": "2026-12-06",
-   "priceNote": "No Amazon US listing as of 2026-12-06; price held from vendor reference (checked Amazon search)"
+   "priceNote": "No Amazon US listing as of 2026-12-12: search for 'Kind LED X750' returns 'No results', and the broader grow-light SERP surfaces no Kind fixture. Price held at $995 from vendor reference"
   },
   {
    "id": "hlg-650-r-spec",
@@ -553,9 +553,9 @@
    "reviews": 400,
    "best": "quality",
    "search": "HLG+650R+RSpec+LED+grow+light",
-   "updated": "2026-12-06",
+   "updated": "2026-12-12",
    "priceDate": "2026-12-06",
-   "priceNote": "No Amazon US listing as of 2026-12-06; price held from vendor reference (checked Amazon search)"
+   "priceNote": "No Amazon US listing as of 2026-12-12: 'HLG 650R' search returns only Mean Well HLG-600H/650H LED drivers, no HLG fixture. Price held at $899 from vendor reference"
   }
  ],
  "categories": [
@@ -589,5 +589,5 @@
   }
  ],
  "tag": "tabletopharve-20",
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }
