@@ -166,10 +166,10 @@
    "best": "mid-range",
    "search": "AC+Infinity+IONBEAM+S16+LED+grow+light",
    "asin": "B0C67BVDVH",
-   "priceUpdated": "2026-12-14",
-   "priceDate": "2026-12-14",
-   "updated": "2026-12-14",
-   "note": "Live Amazon price $89.99 (2026-12-14); unchanged"
+   "priceUpdated": "2026-12-18",
+   "priceDate": "2026-12-18",
+   "updated": "2026-12-18",
+   "note": "Live Amazon price $89.99 (2026-12-18); unchanged"
   },
   {
    "id": "viparspectra-p600",
@@ -186,10 +186,10 @@
    "search": "VIPARSPECTRA+P600+LED+grow+light",
    "asin": "B089NXK3Q2",
    "priceUpdated": "2026-12-02",
-   "priceDate": "2026-12-14",
-   "updated": "2026-12-14",
+   "priceDate": "2026-12-18",
+   "updated": "2026-12-18",
    "available": false,
-   "priceNote": "Currently unavailable on Amazon US as of 2026-12-14 ('We don't know when or if this item will be back in stock'); price held at $70.00"
+   "priceNote": "Currently unavailable on Amazon US as of 2026-12-18 ('We don't know when or if this item will be back in stock'); price held at $70.00"
   },
   {
    "id": "growers-choice-roi-e720",
@@ -244,10 +244,10 @@
    "search": "Unit+Farm+UF-2000+LED+grow+light",
    "asin": "B08JCQ6SGD",
    "available": false,
-   "priceNote": "Currently unavailable on Amazon US as of 2026-12-14 ('We don't know when or if this item will be back in stock'); price held at $110.00",
-   "updated": "2026-12-14",
+   "priceNote": "Currently unavailable on Amazon US as of 2026-12-18 ('We don't know when or if this item will be back in stock'); price held at $110.00",
+   "updated": "2026-12-18",
    "priceUpdated": "2026-12-09",
-   "priceDate": "2026-12-14"
+   "priceDate": "2026-12-18"
   },
   {
    "id": "maxsisun-pb-2000",
@@ -283,10 +283,10 @@
    "search": "Vivosun+VS1000+LED+grow+light",
    "asin": "B09F2MG2L8",
    "available": false,
-   "priceNote": "Currently unavailable on Amazon US as of 2026-12-14 ('We don't know when or if this item will be back in stock'); price held at $76.00",
-   "updated": "2026-12-14",
+   "priceNote": "Currently unavailable on Amazon US as of 2026-12-18 ('We don't know when or if this item will be back in stock'); price held at $76.00",
+   "updated": "2026-12-18",
    "priceUpdated": "2026-12-09",
-   "priceDate": "2026-12-14"
+   "priceDate": "2026-12-18"
   },
   {
    "id": "mars-hydro-ts-600",
@@ -329,7 +329,7 @@
   {
    "id": "viparspectra-p2000",
    "name": "VIPARSPECTRA P2000",
-   "price": 149.99,
+   "price": 129.99,
    "watts": 200,
    "coverage": "2.5x2.5 flower / 3.5x3.5 veg",
    "chips": "Samsung LED",
@@ -340,10 +340,10 @@
    "best": "upgrade",
    "search": "VIPARSPECTRA+P2000+LED+grow+light",
    "asin": "B085W3LY4Q",
-   "updated": "2026-12-14",
-   "priceDate": "2026-12-14",
-   "priceUpdated": "2026-12-14",
-   "note": "Live Amazon price $149.99 (2026-12-14); unchanged"
+   "updated": "2026-12-18",
+   "priceDate": "2026-12-18",
+   "priceUpdated": "2026-12-18",
+   "note": "Live Amazon price $129.99 (2026-12-18), Limited time deal, 13% off list $149.99; deal price stored per TH policy (replaces $149.99)"
   },
   {
    "id": "spider-farmer-sf-3000",
@@ -593,5 +593,5 @@
   }
  ],
  "tag": "tabletopharve-20",
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }
