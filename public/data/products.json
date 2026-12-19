@@ -205,10 +205,10 @@
    "best": "commercial",
    "search": "Growers+Choice+ROI-E720+LED+grow+light",
    "asin": "B0CBL3ZC2K",
-   "priceUpdated": "2026-12-15",
-   "priceDate": "2026-12-15",
-   "updated": "2026-12-15",
-   "note": "Live Amazon price $720.00 (2026-12-15), only 11 left in stock; unchanged"
+   "priceUpdated": "2026-12-19",
+   "priceDate": "2026-12-19",
+   "updated": "2026-12-19",
+   "note": "Live Amazon price $720.00 (2026-12-19), only 8 left in stock; unchanged"
   },
   {
    "id": "phlizon-cree-cob",
@@ -302,15 +302,15 @@
    "best": "budget",
    "search": "Mars+Hydro+TS-600+LED+grow+light",
    "asin": "B07VL8FZS1",
-   "updated": "2026-12-15",
-   "priceUpdated": "2026-12-15",
-   "priceDate": "2026-12-15",
-   "note": "Live Amazon price $56.99 (2026-12-15); unchanged"
+   "updated": "2026-12-19",
+   "priceUpdated": "2026-12-19",
+   "priceDate": "2026-12-19",
+   "note": "Live Amazon price $56.99 (2026-12-19); unchanged"
   },
   {
    "id": "viparspectra-xs1000",
    "name": "VIPARSPECTRA XS1000",
-   "price": 99.99,
+   "price": 69.93,
    "watts": 100,
    "coverage": "2x2 ft",
    "chips": "Samsung LM301H",
@@ -321,10 +321,10 @@
    "best": "entry",
    "search": "VIPARSPECTRA+XS1000+LED+grow+light",
    "asin": "B08CK426V5",
-   "updated": "2026-12-15",
-   "priceUpdated": "2026-12-15",
-   "priceDate": "2026-12-15",
-   "note": "Live Amazon price $99.99 (2026-12-15); unchanged"
+   "updated": "2026-12-19",
+   "priceUpdated": "2026-12-19",
+   "priceDate": "2026-12-19",
+   "note": "Live Amazon price $69.93 (2026-12-19), Limited time deal, 30% off list $99.99; deal price stored per TH policy (replaces $99.99)"
   },
   {
    "id": "viparspectra-p2000",
@@ -393,10 +393,10 @@
    "best": "value",
    "search": "AC+Infinity+IONFRAME+EVO3+LED+grow+light",
    "asin": "B0C4M37X6F",
-   "updated": "2026-12-15",
-   "priceDate": "2026-12-15",
-   "note": "Live Amazon price $299.00 (2026-12-15); unchanged",
-   "priceUpdated": "2026-12-15"
+   "updated": "2026-12-19",
+   "priceDate": "2026-12-19",
+   "note": "Live Amazon price $299.00 (2026-12-19); unchanged",
+   "priceUpdated": "2026-12-19"
   },
   {
    "id": "ac-infinity-ionframe-evo8",
@@ -412,10 +412,10 @@
    "best": "large",
    "search": "AC+Infinity+IONFRAME+EVO8+LED+grow+light",
    "asin": "B0C4M4PBGG",
-   "updated": "2026-12-15",
-   "priceDate": "2026-12-15",
-   "note": "Live Amazon price $799.00 (2026-12-15); unchanged",
-   "priceUpdated": "2026-12-15"
+   "updated": "2026-12-19",
+   "priceDate": "2026-12-19",
+   "note": "Live Amazon price $799.00 (2026-12-19); unchanged",
+   "priceUpdated": "2026-12-19"
   },
   {
    "id": "mars-hydro-fc-4800",
@@ -593,5 +593,5 @@
   }
  ],
  "tag": "tabletopharve-20",
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }
