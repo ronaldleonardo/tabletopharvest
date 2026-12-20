@@ -14,10 +14,10 @@
    "best": "overall",
    "search": "Spider+Farmer+SF-1000+LED+grow+light",
    "asin": "B07TS82HWB",
-   "updated": "2026-12-16",
-   "priceDate": "2026-12-16",
-   "priceUpdated": "2026-12-16",
-   "note": "Live Amazon price $69.99 (2026-12-16); unchanged"
+   "updated": "2026-12-20",
+   "priceDate": "2026-12-20",
+   "priceUpdated": "2026-12-20",
+   "note": "Live Amazon price $69.99 (2026-12-20); unchanged"
   },
   {
    "id": "mars-hydro-ts-1000",
@@ -33,10 +33,10 @@
    "best": "value",
    "search": "Mars+Hydro+TS-1000+LED+grow+light",
    "asin": "B07RSRX1RS",
-   "updated": "2026-12-16",
-   "note": "Live Amazon price $79.99 (2026-12-16), 6% off typical $85.49; unchanged",
-   "priceDate": "2026-12-16",
-   "priceUpdated": "2026-12-16"
+   "updated": "2026-12-20",
+   "note": "Live Amazon price $79.99 (2026-12-20); unchanged",
+   "priceDate": "2026-12-20",
+   "priceUpdated": "2026-12-20"
   },
   {
    "id": "viparspectra-xs1500",
@@ -52,10 +52,10 @@
    "best": "runner-up",
    "search": "Viparspectra+XS1500+Pro+LED+grow+light",
    "asin": "B0BNVFMJ5J",
-   "updated": "2026-12-16",
-   "priceUpdated": "2026-12-16",
-   "priceDate": "2026-12-16",
-   "note": "Live Amazon price $84.98 (2026-12-16), Limited time deal, 15% off list $99.99; deal price stored per TH policy (replaces $99.99)"
+   "updated": "2026-12-20",
+   "priceUpdated": "2026-12-20",
+   "priceDate": "2026-12-20",
+   "note": "Live Amazon price $84.98 (2026-12-20), deal badge gone, regular price now; unchanged"
   },
   {
    "id": "barrina-t5-4pack",
@@ -431,10 +431,10 @@
    "best": "upgrade",
    "search": "Mars+Hydro+FC-4800+LED+grow+light",
    "asin": "B08BLGRZX7",
-   "updated": "2026-12-16",
-   "priceDate": "2026-12-16",
-   "priceUpdated": "2026-12-16",
-   "note": "Live Amazon price $339.99 (2026-12-16); unchanged"
+   "updated": "2026-12-20",
+   "priceDate": "2026-12-20",
+   "priceUpdated": "2026-12-20",
+   "note": "Live Amazon price $339.99 (2026-12-20); unchanged"
   },
   {
    "id": "hlg-300l-rspec",
@@ -521,11 +521,11 @@
    "reviews": 500,
    "best": "large",
    "search": "Medic+Grow+Fold-8+LED+grow+light",
-   "updated": "2026-12-16",
-   "priceDate": "2026-12-16",
+   "updated": "2026-12-20",
+   "priceDate": "2026-12-20",
    "asin": "B0HHJ3R3BC",
-   "note": "Live Amazon price $269.99 (2026-12-16); unchanged",
-   "priceUpdated": "2026-12-16"
+   "note": "Live Amazon price $269.99 (2026-12-20); unchanged",
+   "priceUpdated": "2026-12-20"
   },
   {
    "id": "kind-led-x750",
@@ -593,5 +593,5 @@
   }
  ],
  "tag": "tabletopharve-20",
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }
