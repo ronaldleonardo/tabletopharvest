@@ -824,8 +824,8 @@
       "hypochlorous acid",
       "scrub brush"
     ],
-    "status": "pending",
-    "notes": "Sanitation follow-up to the root rot article. High intent for repeat growers."
+    "status": "done",
+    "notes": "Sanitation follow-up to the root rot article. High intent for repeat growers. Published 2026-12-22."
   },
   {
     "keyword": "best air pump for hydroponics small system",
@@ -863,5 +863,29 @@
     ],
     "status": "pending",
     "notes": "Commercial gap: site covers EC/ppm and water changes but has no nutrient pick article. Compare 3-part vs 1-part, cost per gallon, and the lettuce EC band 0.8-1.6."
+  },
+  {
+    "keyword": "best timer for grow lights",
+    "slug": "best-timer-for-grow-lights",
+    "intent": "commercial",
+    "products": [
+      "mechanical outlet timer",
+      "digital light timer",
+      "smart plug"
+    ],
+    "status": "pending",
+    "notes": "Commercial gap: site covers light hours and DLI but has no timer pick. Compare mechanical vs digital vs smart plug, cost per year, failure modes."
+  },
+  {
+    "keyword": "how to transplant seedlings into hydroponics",
+    "slug": "how-to-transplant-seedlings-into-hydroponics",
+    "intent": "informational",
+    "products": [
+      "net cups",
+      "clay pebbles",
+      "rockwool cubes"
+    ],
+    "status": "pending",
+    "notes": "Bridge between how-to-start-seeds-indoors and root rot. Failure angle: rockwool squeeze, root damage, water level drop after transplant."
   }
 ]
