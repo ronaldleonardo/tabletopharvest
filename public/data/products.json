@@ -258,10 +258,10 @@
    "reviews": 2100,
    "best": "power",
    "search": "Maxsisun+PB-2000+LED+grow+light",
-   "updated": "2026-12-23",
+   "updated": "2026-12-29",
    "priceUpdated": "2026-12-09",
    "priceDate": "2026-12-03",
-   "note": "No buyable Amazon US listing found via Amazon search (2026-12-23); price held at $140"
+   "note": "No buyable Amazon US listing found via Amazon search (2026-12-29); price held at $140"
   },
   {
    "id": "vivosun-vs1000",
@@ -277,10 +277,10 @@
    "best": "economy",
    "search": "Vivosun+VS1000+LED+grow+light",
    "asin": "B09F2MG2L8",
-   "updated": "2026-12-23",
+   "updated": "2026-12-29",
    "priceUpdated": "2026-12-09",
    "priceDate": "2026-12-18",
-   "note": "Currently unavailable on Amazon US (2026-12-23) ('We don't know when or if this item will be back in stock'); price held at $76.00"
+   "note": "Currently unavailable on Amazon US (2026-12-29) ('We don't know when or if this item will be back in stock'); price held at $76.00"
   },
   {
    "id": "mars-hydro-ts-600",
@@ -296,10 +296,10 @@
    "best": "budget",
    "search": "Mars+Hydro+TS-600+LED+grow+light",
    "asin": "B07VL8FZS1",
-   "updated": "2026-12-23",
-   "priceUpdated": "2026-12-23",
-   "priceDate": "2026-12-23",
-   "note": "Live Amazon price $56.99 (2026-12-23); unchanged"
+   "updated": "2026-12-29",
+   "priceUpdated": "2026-12-29",
+   "priceDate": "2026-12-29",
+   "note": "Live Amazon price $56.99 (2026-12-29), in stock; unchanged"
   },
   {
    "id": "viparspectra-xs1000",
@@ -315,10 +315,10 @@
    "best": "entry",
    "search": "VIPARSPECTRA+XS1000+LED+grow+light",
    "asin": "B08CK426V5",
-   "updated": "2026-12-23",
-   "priceUpdated": "2026-12-23",
-   "priceDate": "2026-12-23",
-   "note": "Live Amazon price $99.99 (2026-12-23), non-Prime buybox (Prime-only $79.99); deal ended, restored regular price"
+   "updated": "2026-12-29",
+   "priceUpdated": "2026-12-29",
+   "priceDate": "2026-12-29",
+   "note": "Live Amazon price $99.99 (2026-12-29), non-Prime NEW buybox; unchanged"
   },
   {
    "id": "viparspectra-p2000",
@@ -334,10 +334,10 @@
    "best": "upgrade",
    "search": "VIPARSPECTRA+P2000+LED+grow+light",
    "asin": "B085W3LY4Q",
-   "updated": "2026-12-23",
-   "priceDate": "2026-12-23",
-   "priceUpdated": "2026-12-23",
-   "note": "Live Amazon price $149.99 (2026-12-23); deal ended, restored regular price"
+   "updated": "2026-12-29",
+   "priceDate": "2026-12-29",
+   "priceUpdated": "2026-12-29",
+   "note": "Live Amazon price $149.99 (2026-12-29), in stock; unchanged"
   },
   {
    "id": "spider-farmer-sf-3000",
@@ -589,5 +589,5 @@
   }
  ],
  "tag": "tabletopharve-20",
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }
