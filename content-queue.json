@@ -836,8 +836,8 @@
       "air stone",
       "check valve"
     ],
-    "status": "pending",
-    "notes": "Oxygen-delivery buyer intent. Links back to root rot + water temperature."
+    "status": "done",
+    "notes": "Oxygen-delivery buyer intent. Links back to root rot + water temperature. Published 2026-12-29. Answer-first commercial guide: 1 L/min per gallon of ACTUAL water (a 5-gallon bucket holds 3.5 gallons, needs 4-5 L/min), a $20-35 dual-outlet pump, two 4-inch sintered discs, a check valve. Middle twist: the pump is a mixer not an oxygenator, bubbles mostly move water and the oxygen enters at the surface; water has a saturation ceiling (20C 9.1 mg/L, 25C 8.3, 30C 7.6) so a 45 L/min pump added nothing. My test: 45 L/min 20W pump vs quiet 5W pump on two totes, DO 8.4 vs 8.3 mg/L, big-pump tote 2.5F warmer and pH 5.8 to 6.4 overnight (CO2 stripping). Covers the 3.5 rule, free-air ratings vs depth (27.7 in water = 1 psi), GPH to L/min (1 GPH = 0.063 L/min), noise (45 dB spec, foam pad/bungee/silicone airline, Reddit DOA complaints), stones as consumables, back-siphon check valve, pump failure at 2am, 9 PAA answers. Prices checked 2026-12-29 via jina: Hygger quiet adjustable $33.99, Pawfly 4-inch discs 2-pack $13.99, Active Aqua 6-outlet 45 L/min 20W $59.99, EcoPlus 793 GPH 18W $71.02. 6 affiliate products (6 instances), 6 internal posts + /grow-lights, plus 3 NEW inbound links from hydroponic-water-temperature, hydroponic-root-rot-fix, lettuce-root-rot-hydroponics. Hero: image_generate gemini-3-pro-image, sharp 1344x768 jpg 131KB. Title 41 renders 60, meta 155, 3,411 prose words, 11 H2, 0 em dashes, 0 amzn.to."
   },
   {
     "keyword": "how to stop lettuce bolting indoors",
