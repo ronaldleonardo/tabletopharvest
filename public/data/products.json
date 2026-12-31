@@ -443,9 +443,9 @@
    "reviews": 900,
    "best": "quality",
    "search": "HLG+300L+RSpec+LED+grow+light",
-   "updated": "2026-12-25",
+   "updated": "2026-12-31",
    "priceDate": "2026-12-05",
-   "priceNote": "No HLG 300L RSpec listing on Amazon US (2026-12-25): Amazon search for 'HLG 300L RSpec' returns only an HLG-320H LED driver and other brands; previous ASIN B085SVBMZ5 no longer resolves. Price held at $350",
+   "priceNote": "No HLG 300L RSpec listing on Amazon US (2026-12-31): Amazon search for 'HLG 300L RSpec' returns no HLG fixtures (only other brands), and previous ASIN B085SVBMZ5 does not resolve. Price held at $350",
    "available": false
   },
   {
@@ -461,9 +461,9 @@
    "reviews": 700,
    "best": "value-alt",
    "search": "Migro+Aray+4+LED+grow+light",
-   "updated": "2026-12-25",
+   "updated": "2026-12-31",
    "priceDate": "2026-12-05",
-   "priceNote": "MIGRO ARAY 4 listing B09WGTF3BL still shows 'Currently unavailable' on Amazon US (2026-12-25, no featured offer); Amazon search returns no MIGRO products; newer ARAY 4x4 B0C77NLC5G is also unavailable. Price held at $269",
+   "priceNote": "MIGRO ARAY 4 listing B09WGTF3BL still shows 'Currently unavailable' / 'No featured offers available' on Amazon US (2026-12-31); Amazon search for 'MIGRO ARAY 4' redirects to 'migro array 4' and returns no MIGRO products. Price held at $269",
    "available": false
   },
   {
@@ -479,9 +479,9 @@
    "reviews": 1100,
    "best": "commercial",
    "search": "Gavita+1700E+LED+grow+light",
-   "updated": "2026-12-25",
+   "updated": "2026-12-31",
    "priceDate": "2026-12-05",
-   "priceNote": "Gavita Pro 1700e 645W listing B0HVS477BC appears in Amazon US search ($1,395.00) but its PDP shows 'Currently unavailable' (2026-12-25); only E-Series adapter B098SMGG5D is buyable. Price held at $699",
+   "priceNote": "No buyable Gavita Pro 1700e listing on Amazon US (2026-12-31): search returns only Gavita E-Series adapter, Clone Bar and cable terminals plus a beeslighting.com external ad ($1,395.00); previous ASIN B0HVS477BC still resolves to 'Currently unavailable'. Price held at $699",
    "available": false
   },
   {
@@ -497,9 +497,9 @@
    "reviews": 1400,
    "best": "economy",
    "search": "BloomPlus+XP-2500+LED+grow+light",
-   "updated": "2026-12-25",
+   "updated": "2026-12-31",
    "priceDate": "2026-12-05",
-   "priceNote": "No BloomPlus XP-2500 listing on Amazon US (2026-12-25): Amazon search for 'BLOOM PLUS XP2500' returns zero results and old ASIN B09WVJMFYX does not resolve. Price held at $160",
+   "priceNote": "No BloomPlus XP-2500 listing on Amazon US (2026-12-31): Amazon search for 'BloomPlus XP-2500' returns no BloomPlus products and old ASIN B09WVJMFYX does not resolve. Price held at $160",
    "available": false
   },
   {
@@ -515,11 +515,11 @@
    "reviews": 500,
    "best": "large",
    "search": "Medic+Grow+Fold-8+LED+grow+light",
-   "updated": "2026-12-25",
-   "priceDate": "2026-12-25",
+   "updated": "2026-12-31",
+   "priceDate": "2026-12-31",
    "asin": "B0HHJ3R3BC",
-   "note": "Live Amazon price $269.99 (2026-12-25); unchanged",
-   "priceUpdated": "2026-12-25"
+   "note": "Live Amazon price $269.99 (2026-12-31), in stock; unchanged",
+   "priceUpdated": "2026-12-31"
   },
   {
    "id": "kind-led-x750",
@@ -589,5 +589,5 @@
   }
  ],
  "tag": "tabletopharve-20",
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }
