@@ -14,15 +14,16 @@
    "best": "overall",
    "search": "Spider+Farmer+SF-1000+LED+grow+light",
    "asin": "B07TS82HWB",
-   "updated": "2026-12-26",
+   "updated": "2027-01-01",
    "priceDate": "2026-12-26",
    "priceUpdated": "2026-12-26",
-   "note": "Live Amazon price $69.99 (2026-12-26); unchanged"
+   "priceNote": "No new buybox on Amazon US (2027-01-01): listing shows 'no featured offers' and only a used offer at $69.99 (1 left). Price held at $69.99",
+   "available": false
   },
   {
    "id": "mars-hydro-ts-1000",
    "name": "Mars Hydro TS-1000",
-   "price": 79.99,
+   "price": 85.49,
    "watts": 150,
    "coverage": "2x2 flower / 3x3 veg",
    "chips": "Samsung LM301B",
@@ -33,10 +34,10 @@
    "best": "value",
    "search": "Mars+Hydro+TS-1000+LED+grow+light",
    "asin": "B07RSRX1RS",
-   "updated": "2026-12-26",
-   "note": "Live Amazon price $79.99 (2026-12-26); unchanged",
-   "priceDate": "2026-12-26",
-   "priceUpdated": "2026-12-26"
+   "updated": "2027-01-01",
+   "note": "Live Amazon price $85.49 (2027-01-01), NEW buybox in stock; up from $79.99",
+   "priceDate": "2027-01-01",
+   "priceUpdated": "2027-01-01"
   },
   {
    "id": "viparspectra-xs1500",
@@ -52,10 +53,10 @@
    "best": "runner-up",
    "search": "Viparspectra+XS1500+Pro+LED+grow+light",
    "asin": "B0BNVFMJ5J",
-   "updated": "2026-12-26",
-   "priceUpdated": "2026-12-26",
-   "priceDate": "2026-12-26",
-   "note": "Live Amazon price $99.99 (2026-12-26), up from $84.98; regular NEW buybox $99.99 (Prime-member price $89.99 ignored), List Price $99.99"
+   "updated": "2027-01-01",
+   "priceUpdated": "2027-01-01",
+   "priceDate": "2027-01-01",
+   "note": "Live Amazon price $99.99 (2027-01-01), NEW buybox in stock; Prime-member $89.99 ignored; unchanged"
   },
   {
    "id": "barrina-t5-4pack",
@@ -534,9 +535,9 @@
    "reviews": 600,
    "best": "commercial",
    "search": "Kind+LED+X750+LED+grow+light",
-   "updated": "2026-12-26",
+   "updated": "2027-01-01",
    "priceDate": "2026-12-06",
-   "priceNote": "No Amazon US listing for Kind LED X750 (2026-12-26): Amazon search still returns no results; web results only point to Kind's brand store for K5/XL1000 models. Price held at $995 from vendor reference",
+   "priceNote": "No Amazon US listing for Kind LED X750 (2027-01-01): Amazon search returns only other-brand grow lights; Kind sells X750 direct at kindledgrowlights.com. Price held at $995 from vendor reference",
    "available": false
   },
   {
@@ -552,9 +553,9 @@
    "reviews": 400,
    "best": "quality",
    "search": "HLG+650R+RSpec+LED+grow+light",
-   "updated": "2026-12-26",
+   "updated": "2027-01-01",
    "priceDate": "2026-12-06",
-   "priceNote": "No Amazon US listing for HLG 650R RSpec (2026-12-26): Amazon search returns only Mean Well HLG-600H/650H LED drivers; HLG sells the fixture direct at hlg.com. Price held at $899 from vendor reference",
+   "priceNote": "No Amazon US listing for HLG 650R RSpec (2027-01-01): Amazon search returns only other-brand grow lights and HLG drivers (previous ASIN B08JP7694C is the HLG 600 Rspec and is Currently unavailable); HLG sells the fixture direct at hlg.com. Price held at $899 from vendor reference",
    "available": false
   }
  ],
@@ -589,5 +590,5 @@
   }
  ],
  "tag": "tabletopharve-20",
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }
