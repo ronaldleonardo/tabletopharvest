@@ -72,15 +72,15 @@
    "best": "budget",
    "search": "Barrina+T5+4-Pack+LED+grow+light",
    "asin": "B0BKPF8D8G",
-   "updated": "2026-12-27",
-   "priceUpdated": "2026-12-27",
-   "priceDate": "2026-12-27",
-   "note": "Live Amazon price $31.99 (2026-12-27), NEW buybox; Prime-only $27.19 ignored; unchanged"
+   "updated": "2027-01-02",
+   "priceUpdated": "2027-01-02",
+   "priceDate": "2027-01-02",
+   "note": "Live Amazon price $31.99 (2027-01-02), NEW buybox in stock; unchanged"
   },
   {
    "id": "aerogarden-harvest",
    "name": "AeroGarden Harvest",
-   "price": 65.99,
+   "price": 79.99,
    "watts": 20,
    "coverage": "Countertop",
    "chips": "LED",
@@ -91,10 +91,10 @@
    "best": "starter",
    "search": "AeroGarden+Harvest+LED+grow+light",
    "asin": "B07CKK8Z78",
-   "updated": "2026-12-27",
-   "priceUpdated": "2026-12-27",
-   "priceDate": "2026-12-27",
-   "note": "Live Amazon price $65.99 (2026-12-27), Limited time deal 18% off list $79.99 still active; unchanged"
+   "updated": "2027-01-02",
+   "priceUpdated": "2027-01-02",
+   "priceDate": "2027-01-02",
+   "note": "Live Amazon price $79.99 (2027-01-02), NEW buybox in stock; up from $65.99"
   },
   {
    "id": "hlg-100-rspec",
@@ -110,9 +110,10 @@
    "best": "quality",
    "search": "HLG+100+RSpec+LED+grow+light",
    "asin": "B07C59J8L2",
-   "updated": "2026-12-27",
+   "updated": "2027-01-02",
    "priceDate": "2026-12-17",
-   "note": "Currently unavailable on Amazon US (2026-12-27); price held, last verified 2026-12-17"
+   "priceNote": "No buybox on Amazon US (2027-01-02): listing shows 'Currently unavailable'. Price held at $150 from vendor reference",
+   "available": false
   },
   {
    "id": "spider-farmer-sf-2000",
@@ -128,10 +129,10 @@
    "best": "upgrade",
    "search": "Spider+Farmer+SF-2000+LED+grow+light",
    "asin": "B07TVD1Y3K",
-   "priceUpdated": "2026-12-27",
-   "priceDate": "2026-12-27",
-   "updated": "2026-12-27",
-   "note": "Live Amazon price $145.99 (2026-12-27); unchanged"
+   "priceUpdated": "2027-01-02",
+   "priceDate": "2027-01-02",
+   "updated": "2027-01-02",
+   "note": "Live Amazon price $149.99 (2027-01-02), NEW buybox in stock; +2.7% vs stored $145.99, below 10% threshold; held at $145.99"
   },
   {
    "id": "mars-hydro-fc-3000",
@@ -147,10 +148,10 @@
    "best": "large",
    "search": "Mars+Hydro+FC-3000+LED+grow+light",
    "asin": "B08BLGQKMY",
-   "priceUpdated": "2026-12-27",
-   "priceDate": "2026-12-27",
-   "updated": "2026-12-27",
-   "note": "Live Amazon price $199.99 (2026-12-27); unchanged"
+   "priceUpdated": "2027-01-02",
+   "priceDate": "2027-01-02",
+   "updated": "2027-01-02",
+   "note": "Live Amazon price $199.99 (2027-01-02), NEW buybox in stock; unchanged"
   },
   {
    "id": "ac-infinity-ionbeam",
@@ -590,5 +591,5 @@
   }
  ],
  "tag": "tabletopharve-20",
- "updated": "2027-01-01"
+ "updated": "2027-01-02"
 }
